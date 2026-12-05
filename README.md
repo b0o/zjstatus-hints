@@ -1,5 +1,10 @@
 # zjstatus-hints
 
+> [!WARNING]
+> **This project is no longer maintained and has been archived.**
+>
+> A more actively developed fork is available at [myah-mitchell/zjhints](https://github.com/myah-mitchell/zjhints). Note that I have not reviewed this fork and do not endorse it; use it at your own discretion.
+
 A [Zellij](https://github.com/zellij-org/zellij) plugin that displays context-aware key bindings for each Zellij mode. Extends the functionality of [zjstatus](https://github.com/dj95/zjstatus).
 
 ![2025-06-06_16-23-55_region](https://github.com/user-attachments/assets/cfb93423-f37c-410a-aca9-a49290312d0e)
